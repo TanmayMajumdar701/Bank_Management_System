@@ -1,5 +1,5 @@
 # Bank Management System
-A desktop-based Bank Management System developed using Java Swing, MySQL, and JDBC. The application provides basic banking operations along with user authentication and account management.
+A desktop-based Bank Management System developed using Java Swing, MySQL, and JDBC. The application provides basic banking operations along with user authentication and account management. <br>
 # Features
 User authentication <br>
 Account creation <br>  
